@@ -1,0 +1,4 @@
+<resources>
+    <color name="flavor_background">#F3E5AB</color> <!-- beige -->
+    <color name="flavor_text">#000000</color>
+</resources>
